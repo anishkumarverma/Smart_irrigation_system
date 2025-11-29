@@ -1,13 +1,14 @@
 {
   "project_info": {
-    "project_number": "984097628429",
-    "project_id": "innoventures-bbd5c",
-    "storage_bucket": "innoventures-bbd5c.firebasestorage.app"
+    "project_number": "829196066757",
+    "firebase_url": "https://innoventures2-default-rtdb.firebaseio.com",
+    "project_id": "innoventures2",
+    "storage_bucket": "innoventures2.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:984097628429:android:e1ecb1ed45d81c11b05044",
+        "mobilesdk_app_id": "1:829196066757:android:60131ea36de05b5b3575ac",
         "android_client_info": {
           "package_name": "com.paruluniversity.innoventures_precisionfarming"
         }
@@ -15,7 +16,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDvw88BJIBDdRxkS34_IgDLf-rNNSMsmjs"
+          "current_key": "AIzaSyCB-QtH028T8-sMKRXRXfNK2Db1-VUpO_I"
         }
       ],
       "services": {

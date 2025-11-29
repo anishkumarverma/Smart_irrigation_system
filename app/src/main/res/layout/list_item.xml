@@ -20,5 +20,5 @@
         android:text="Crop Name"
         android:textSize="18sp"
         android:textStyle="bold"
-        android:textColor="@android:color/black" />
+        android:textColor="@color/green" />
 </LinearLayout>

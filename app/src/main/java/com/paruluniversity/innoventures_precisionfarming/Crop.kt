@@ -1,10 +1,13 @@
 package com.paruluniversity.innoventures_precisionfarming
 
-import android.health.connect.datatypes.units.Temperature
+data class Crop(
+    val name: String,
+    val description: String,
+//    val description1: String,
+    val location: String,
+    val imageId: Int,
+    val temperature: String,
+//    val moisture1: String,
+//    val suggesitions1: String
 
-data class Crop(val name: String,
-                val description: String,
-                val location: String,
-                val imageId: Int,
-                val temperature: String
 )

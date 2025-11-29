@@ -20,7 +20,7 @@ import java.util.Locale
 
 class WeatherForecast : AppCompatActivity() {
 
-    val CITY : String = "Raipur"
+    val CITY : String = "Vadodara"
     val API : String = "6e9031235d2c3d0a2848e99dc2ebf3bf"
 
 

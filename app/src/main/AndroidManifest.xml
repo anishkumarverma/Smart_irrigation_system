@@ -12,6 +12,21 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.InnoVentures_PrecisionFarming">
         <activity
+            android:name=".CropDetail1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity3"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".CropDetailActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".AddCrops"
+            android:exported="false" />
+        <activity
             android:name=".CropDetailActivity"
             android:exported="false" />
         <activity
@@ -45,10 +60,6 @@
         <activity
             android:name=".WeatherForecast"
             android:exported="false" />
-        <activity
-            android:name=".SoilMoisture"
-            android:exported="false" />
-
     </application>
 
 </manifest>

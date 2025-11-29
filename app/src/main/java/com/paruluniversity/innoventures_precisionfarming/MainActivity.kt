@@ -55,13 +55,14 @@ class MainActivity : AppCompatActivity() {
             startActivity(intent)
         }
         temp.setOnClickListener {
-            showToast("CropTemperature Clicked")
+            showToast("AddCrops Clicked")
+            val intent = Intent(this, AddCrops::class.java)
+            startActivity(intent)
 
         }
         soil.setOnClickListener {
             showToast("SoilMoisture Clicked")
-            val intent = Intent(this, SoilMoisture::class.java)
-            startActivity(intent)
+
         }
         water.setOnClickListener {
             showToast("WaterLevel Clicked")

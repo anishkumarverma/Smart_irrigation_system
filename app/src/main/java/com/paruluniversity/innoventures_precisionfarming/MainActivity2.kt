@@ -2,10 +2,8 @@ package com.paruluniversity.innoventures_precisionfarming
 
 import android.content.Intent
 import android.os.Bundle
-import android.widget.AdapterView
 import androidx.appcompat.app.AppCompatActivity
 import com.paruluniversity.innoventures_precisionfarming.databinding.ActivityMain2Binding
-import com.paruluniversity.innoventures_precisionfarming.databinding.ActivityMainBinding
 
 class MainActivity2 : AppCompatActivity() {
     private lateinit var binding: ActivityMain2Binding
@@ -38,7 +36,12 @@ class MainActivity2 : AppCompatActivity() {
         // Populate the crop list
         cropList = ArrayList()
         for (i in names.indices) {
-            cropList.add(Crop(names[i], descriptions[i], locations[i], images[i], temperature[i]))
+            cropList.add(Crop(
+                names[i],
+                descriptions[i],
+                locations[i],
+                images[i],
+                temperature[i]))
         }
 
         val cropAdapter = CropAdapter(this, cropList)
@@ -58,6 +61,7 @@ class MainActivity2 : AppCompatActivity() {
                     putExtra("location", selectedCrop.location)
                     putExtra("image", selectedCrop.imageId)
                     putExtra("temperature" , selectedCrop.temperature)
+
                 }
                 startActivity(intent)
             }
